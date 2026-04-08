@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Mariah Abreu — Desenvolvedora Back-end</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,500&family=Geist+Mono:wght@300;400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">M<span class="logo-dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="contato.html">Contato</a></li>
+    </ul>
+    <a href="contato.html" class="nav-cta">Fale comigo</a>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-noise"></div>
+    <div class="hero-shape shape-1"></div>
+    <div class="hero-shape shape-2"></div>
+
+    <div class="container hero-inner">
+      <div class="hero-text">
+        <div class="hero-eyebrow reveal">
+          <span class="dot-green"></span>
+          Disponível para oportunidades
+        </div>
+        <h1 class="hero-title reveal">
+          Olá, sou<br>
+          <em>Mariah Abreu</em><span class="title-mark">.</span>
+        </h1>
+        <p class="hero-role reveal">
+          Desenvolvedora <span class="highlight">Back-end</span>
+        </p>
+        <p class="hero-desc reveal">
+          Construo aplicações web completas com foco em back-end — lógica de programação, banco de dados e código organizado que fazem tudo funcionar nos bastidores.
+        </p>
+        <div class="hero-actions reveal">
+          <a href="projetos.html" class="btn btn-dark">Ver Projetos</a>
+          <a href="sobre.html" class="btn btn-outline">Sobre mim →</a>
+        </div>
+      </div>
+
+      <div class="hero-card reveal">
+        <div class="card-header">
+          <span class="card-dot red"></span>
+          <span class="card-dot yellow"></span>
+          <span class="card-dot green"></span>
+          <span class="card-file">consulta.sql</span>
+        </div>
+        <pre class="code-block"><code><span class="c-kw">CREATE TABLE</span> <span class="c-fn">clientes</span> (
+  id       <span class="c-mod">INT</span> <span class="c-dec">AUTO_INCREMENT</span>,
+  nome     <span class="c-mod">VARCHAR</span>(<span class="c-str">100</span>),
+  email    <span class="c-mod">VARCHAR</span>(<span class="c-str">100</span>),
+  <span class="c-kw">PRIMARY KEY</span> (id)
+);
+
+<span class="c-kw">SELECT</span> * <span class="c-kw">FROM</span> <span class="c-fn">clientes</span>
+<span class="c-kw">WHERE</span> nome = <span class="c-str">'Mariah Abreu'</span>;
+<span class="c-dec">-- dev encontrada ✓</span></code></pre>
+        <div class="card-footer">
+          <span class="status-pill">
+            <span class="dot-green sm"></span>
+            Query OK
+          </span>
+          <span class="card-lang">MySQL</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STATS -->
+  <section class="stats-band">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat reveal">
+          <span class="stat-n" data-target="3">0</span><span class="stat-sym">+</span>
+          <p>Projetos</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat reveal">
+          <span class="stat-n" data-target="5">0</span><span class="stat-sym">+</span>
+          <p>Tecnologias</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat reveal">
+          <span class="stat-n" data-target="3">0</span><span class="stat-sym">°</span>
+          <p>Semestre</p>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat reveal">
+          <span class="stat-n" data-target="100">0</span><span class="stat-sym">%</span>
+          <p>Dedicação</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STACK MARQUEE -->
+  <section class="marquee-section">
+    <div class="marquee-track">
+      <span>Python</span><span>•</span>
+      <span>MySQL</span><span>•</span>
+      <span>HTML5</span><span>•</span>
+      <span>CSS3</span><span>•</span>
+      <span>JavaScript</span><span>•</span>
+      <span>Git</span><span>•</span>
+      <span>GitHub</span><span>•</span>
+      <span>VS Code</span><span>•</span>
+      <span>Python</span><span>•</span>
+      <span>MySQL</span><span>•</span>
+      <span>HTML5</span><span>•</span>
+      <span>CSS3</span><span>•</span>
+      <span>JavaScript</span><span>•</span>
+      <span>Git</span><span>•</span>
+      <span>GitHub</span><span>•</span>
+      <span>VS Code</span><span>•</span>
+    </div>
+  </section>
+
+  <!-- FEATURED PROJECTS -->
+  <section class="section">
+    <div class="container">
+      <div class="section-top reveal">
+        <div>
+          <span class="label">— Trabalhos</span>
+          <h2 class="section-title">Projetos em destaque</h2>
+        </div>
+        <a href="projetos.html" class="link-arrow">Ver todos <span>→</span></a>
+      </div>
+
+      <div class="proj-grid">
+        <a href="projetos.html" class="proj-card reveal">
+          <div class="proj-thumb">
+            <div class="proj-thumb-inner">
+          <img src="imagens/cantinhocaseiro.png" alt="Cantinho Caseiro">
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            <h3>Cantinho Caseiro</h3>
+            <p>Site de restaurante com cardápio e interface aconchegante.</p>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </a>
+
+        <a href="projetos.html" class="proj-card reveal">
+          <div class="proj-thumb">
+            <div class="proj-thumb-inner">
+            <img src="imagens/clinica.png" alt="Cantinho Caseiro">
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-tags"><span>HTML</span><span>CSS</span></div>
+            <h3>Clínica Médica</h3>
+            <p>Site institucional de clínica médica com design limpo e profissional.</p>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </a>
+
+        <a href="projetos.html" class="proj-card reveal">
+          <div class="proj-thumb">
+            <div class="proj-thumb-inner">
+          <img src="imagens/diariodaprincesa.png" alt="Cantinho Caseiro">           
+            </div>
+          </div>
+          <div class="proj-body">
+            <div class="proj-tags"><span>HTML</span><span>CSS</span></div>
+            <h3>Diário da Princesa</h3>
+            <p>Fan page do filme com sinopse, elenco e trailer.</p>
+          </div>
+          <div class="proj-arrow">↗</div>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta-section">
+    <div class="container">
+      <div class="cta-inner reveal">
+        <span class="label">— Contato</span>
+        <h2>Vamos construir algo juntos?</h2>
+        <p>Aberta a estágios, projetos e colaborações. Adoro novos desafios!</p>
+        <a href="contato.html" class="btn btn-dark">Entrar em contato</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">Mariah Abreu<span class="logo-dot">.</span></span>
+      <p>© 2025 — Feito com dedicação e muito café ☕</p>
+      <div class="footer-links">
+        <a href="https://github.com/mariahsena" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/mariah-de-sena-duarte-abreu-2360b13a4/" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

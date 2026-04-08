@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contato — Mariah Abreu</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;1,9..144,300;1,9..144,500&family=Geist+Mono:wght@300;400;500&family=Instrument+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+
+  <nav class="navbar" id="navbar">
+    <a href="index.html" class="nav-logo">M<span class="logo-dot">.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="sobre.html">Sobre</a></li>
+      <li><a href="projetos.html">Projetos</a></li>
+      <li><a href="contato.html" class="active">Contato</a></li>
+    </ul>
+    <a href="contato.html" class="nav-cta">Fale comigo</a>
+  </nav>
+
+  <!-- PAGE HEADER -->
+  <section class="page-header">
+    <div class="hero-noise"></div>
+    <div class="hero-shape shape-1"></div>
+    <div class="container">
+      <span class="label reveal">— Contato</span>
+      <h1 class="page-h1 reveal">Bora conversar?</h1>
+      <p class="page-sub reveal">Estou disponível para estágios, projetos e colaborações. Respondo em até 24h!</p>
+    </div>
+  </section>
+
+  <!-- CONTACT MAIN -->
+  <section class="section">
+    <div class="container contact-grid">
+
+      <!-- INFO -->
+      <div class="cinfo reveal">
+        <h2>Entre em contato</h2>
+        <p class="cinfo-lead">Seja para uma oportunidade de trabalho, parceria em projeto ou só para trocar uma ideia sobre tecnologia — fico feliz em ouvir você!</p>
+
+        <div class="clinks">
+          <a href="mailto:mariah@gmail.com" class="clink-item">
+            <div class="clink-icon">✉️</div>
+            <div class="clink-text">
+              <span class="clink-label">Email</span>
+              <span class="clink-val">mariah@gmail.com</span>
+            </div>
+            <span class="clink-arr">→</span>
+          </a>
+
+          <a href="https://www.linkedin.com/in/mariah-de-sena-duarte-abreu-2360b13a4/" target="_blank" class="clink-item">
+            <div class="clink-icon">💼</div>
+            <div class="clink-text">
+              <span class="clink-label">LinkedIn</span>
+              <span class="clink-val">https://www.linkedin.com/in/mariah-de-sena-duarte-abreu-2360b13a4/</span>
+            </div>
+            <span class="clink-arr">→</span>
+          </a>
+
+          <a href="https://github.com/mariahsena" target="_blank" class="clink-item">
+            <div class="clink-icon">💻</div>
+            <div class="clink-text">
+              <span class="clink-label">GitHub</span>
+              <span class="clink-val">https://github.com/mariahsena</span>
+            </div>
+            <span class="clink-arr">→</span>
+          </a>
+
+          <a href="https://instagram.com/mariah" target="_blank" class="clink-item">
+            <div class="clink-icon">📸</div>
+            <div class="clink-text">
+              <span class="clink-label">Instagram</span>
+              <span class="clink-val">@mariah</span>
+            </div>
+            <span class="clink-arr">→</span>
+          </a>
+        </div>
+
+        <div class="avail-card">
+          <span class="dot-green"></span>
+          <div>
+            <strong>Disponível agora</strong>
+            <p>Aberta a estágios, CLT e projetos freelance</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- FORM -->
+      <div class="cform-wrap reveal">
+        <div class="cform-head">
+          <h3>Envie uma mensagem</h3>
+          <span class="mono-tag">Resposta em até 24h</span>
+        </div>
+        <form id="contactForm" class="cform">
+          <div class="fg">
+            <label for="name">Nome</label>
+            <input type="text" id="name" name="name" placeholder="Mariah de Sena Duarte Abreu" required>
+          </div>
+          <div class="fg">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="mariah@gmail.com" required>
+          </div>
+          <div class="fg">
+            <label for="subject">Assunto</label>
+            <input type="text" id="subject" name="subject" placeholder="Ex: Oportunidade de estágio">
+          </div>
+          <div class="fg">
+            <label for="message">Mensagem</label>
+            <textarea id="message" name="message" rows="5" placeholder="Olá Mariah, gostaria de..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-dark btn-full" id="submitBtn">
+            <span class="sbtn-text">Enviar Mensagem</span>
+            <span class="sbtn-arrow">→</span>
+          </button>
+          <div class="form-ok" id="formOk">
+            <span>✓</span>
+            <p>Mensagem enviada! Entrarei em contato em breve.</p>
+          </div>
+        </form>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span class="footer-logo">Mariah Abreu<span class="logo-dot">.</span></span>
+      <p>© 2025 — Feito com dedicação e muito café ☕</p>
+      <div class="footer-links">
+        <a href="https://github.com/mariahsena" target="_blank">GitHub</a>
+        <a href="https://www.linkedin.com/in/mariah-de-sena-duarte-abreu-2360b13a4/" target="_blank">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
